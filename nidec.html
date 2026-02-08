@@ -1,0 +1,1206 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ニデック株 損害賠償請求｜情報待機登録のご案内｜弁護士法人ATB</title>
+  <meta name="description" content="令和7年9月3日時点でニデック株を保有し売却損が生じた投資家の方へ。決算不正疑惑に関する損害賠償請求に向けた情報待機登録のご案内。弁護士法人ATB。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@400;500;600;700;800&family=Zen+Kaku+Gothic+New:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <style>
+    /* ========================================
+       Nidec Investor LP - Judicial Noir
+       ======================================== */
+
+    *, *::before, *::after {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    :root {
+      --bg-primary: #0b0d12;
+      --bg-secondary: #10131a;
+      --bg-card: #161923;
+      --bg-card-hover: #1c1f2c;
+      --bg-elevated: #1e2130;
+      --gold: #c9a55a;
+      --gold-light: #e2cc8a;
+      --gold-dim: #8a7340;
+      --gold-glow: rgba(201, 165, 90, 0.15);
+      --text-primary: #dcd7ce;
+      --text-secondary: #9a968e;
+      --text-muted: #6b6860;
+      --line-green: #06C755;
+      --line-green-dark: #05a648;
+      --line-green-glow: rgba(6, 199, 85, 0.2);
+      --red-accent: #b54a4a;
+      --red-glow: rgba(181, 74, 74, 0.12);
+      --border: #252838;
+      --border-light: #2e3145;
+      --font-display: 'Shippori Mincho B1', 'Yu Mincho', serif;
+      --font-body: 'Zen Kaku Gothic New', -apple-system, BlinkMacSystemFont, sans-serif;
+      --container: 880px;
+      --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+    }
+
+    html {
+      font-size: 16px;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: var(--font-body);
+      color: var(--text-primary);
+      background: var(--bg-primary);
+      line-height: 1.9;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+      overflow-x: hidden;
+    }
+
+    /* --- Noise Texture Overlay --- */
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 9999;
+      opacity: 0.025;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+      background-repeat: repeat;
+      background-size: 256px 256px;
+    }
+
+    .container {
+      max-width: var(--container);
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* --- Shared --- */
+    .section-label {
+      font-family: var(--font-display);
+      font-size: 0.8rem;
+      font-weight: 500;
+      color: var(--gold);
+      letter-spacing: 0.25em;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .section-label::before {
+      content: '';
+      display: block;
+      width: 32px;
+      height: 1px;
+      background: var(--gold-dim);
+    }
+
+    .section-heading {
+      font-family: var(--font-display);
+      font-size: clamp(1.5rem, 3.5vw, 2rem);
+      font-weight: 700;
+      line-height: 1.5;
+      letter-spacing: 0.04em;
+      color: var(--text-primary);
+      margin-bottom: 40px;
+    }
+
+    /* --- Header --- */
+    .header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 100;
+      background: rgba(11, 13, 18, 0.85);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .header-inner {
+      max-width: var(--container);
+      margin: 0 auto;
+      padding: 0 24px;
+      height: 56px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .header-firm {
+      font-family: var(--font-display);
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--gold);
+      letter-spacing: 0.12em;
+    }
+
+    .header-badge {
+      font-size: 0.7rem;
+      color: var(--text-muted);
+      letter-spacing: 0.06em;
+      border: 1px solid var(--border);
+      padding: 3px 10px;
+      border-radius: 3px;
+    }
+
+    /* --- Hero --- */
+    .hero {
+      position: relative;
+      padding: 160px 0 100px;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: -200px;
+      right: -200px;
+      width: 600px;
+      height: 600px;
+      background: radial-gradient(circle, var(--gold-glow) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .hero::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--border-light), transparent);
+    }
+
+    .hero-eyecatch {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--red-glow);
+      border: 1px solid rgba(181, 74, 74, 0.25);
+      border-radius: 4px;
+      padding: 6px 14px;
+      margin-bottom: 32px;
+      animation: fadeInUp 0.8s var(--ease-out) both;
+    }
+
+    .hero-eyecatch-dot {
+      width: 6px;
+      height: 6px;
+      background: var(--red-accent);
+      border-radius: 50%;
+      animation: pulse-dot 2s ease infinite;
+    }
+
+    @keyframes pulse-dot {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.4; }
+    }
+
+    .hero-eyecatch-text {
+      font-size: 0.78rem;
+      font-weight: 500;
+      color: var(--red-accent);
+      letter-spacing: 0.08em;
+    }
+
+    .hero-target {
+      font-family: var(--font-display);
+      font-size: clamp(1.6rem, 4.5vw, 2.6rem);
+      font-weight: 800;
+      line-height: 1.55;
+      letter-spacing: 0.03em;
+      color: var(--text-primary);
+      margin-bottom: 20px;
+      animation: fadeInUp 0.8s 0.1s var(--ease-out) both;
+    }
+
+    .hero-target em {
+      font-style: normal;
+      color: var(--gold);
+      text-decoration: underline;
+      text-decoration-color: var(--gold-dim);
+      text-underline-offset: 6px;
+      text-decoration-thickness: 2px;
+    }
+
+    .hero-sub {
+      font-family: var(--font-display);
+      font-size: clamp(1.05rem, 2.5vw, 1.3rem);
+      font-weight: 500;
+      color: var(--gold-light);
+      letter-spacing: 0.06em;
+      line-height: 1.7;
+      margin-bottom: 48px;
+      animation: fadeInUp 0.8s 0.2s var(--ease-out) both;
+    }
+
+    .hero-cta-area {
+      animation: fadeInUp 0.8s 0.35s var(--ease-out) both;
+    }
+
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(28px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* --- LINE CTA Button --- */
+    .line-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 14px;
+      background: var(--line-green);
+      color: #fff;
+      font-family: var(--font-body);
+      font-size: 1.05rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      padding: 18px 40px;
+      border-radius: 8px;
+      border: none;
+      cursor: pointer;
+      text-decoration: none;
+      transition: background 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+      box-shadow: 0 4px 24px var(--line-green-glow);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .line-cta::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(255,255,255,0.1) 0%, transparent 50%);
+      pointer-events: none;
+    }
+
+    .line-cta:hover {
+      background: var(--line-green-dark);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 32px rgba(6, 199, 85, 0.3);
+    }
+
+    .line-cta:active {
+      transform: translateY(0);
+    }
+
+    .line-cta svg {
+      width: 28px;
+      height: 28px;
+      flex-shrink: 0;
+    }
+
+    .line-cta-note {
+      display: block;
+      margin-top: 14px;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      letter-spacing: 0.04em;
+    }
+
+    /* --- Situation Section --- */
+    .situation {
+      padding: 100px 0;
+      background: var(--bg-secondary);
+      position: relative;
+    }
+
+    .situation::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--border-light), transparent);
+    }
+
+    .situation-body p {
+      font-size: 0.98rem;
+      line-height: 2.1;
+      margin-bottom: 24px;
+      color: var(--text-primary);
+    }
+
+    .situation-body p:last-child {
+      margin-bottom: 0;
+    }
+
+    .situation-highlight {
+      background: var(--bg-card);
+      border-left: 3px solid var(--gold);
+      padding: 28px 32px;
+      border-radius: 0 8px 8px 0;
+      margin-top: 40px;
+    }
+
+    .situation-highlight p {
+      font-family: var(--font-display);
+      font-size: 1rem;
+      font-weight: 500;
+      color: var(--gold-light);
+      line-height: 1.9;
+      margin-bottom: 0;
+    }
+
+    .situation-highlight p + p {
+      margin-top: 8px;
+      font-family: var(--font-body);
+      font-size: 0.88rem;
+      color: var(--text-secondary);
+    }
+
+    /* --- Track Record Section --- */
+    .track-record {
+      padding: 100px 0;
+      background: var(--bg-primary);
+      position: relative;
+    }
+
+    .track-record::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--border-light), transparent);
+    }
+
+    .track-stat {
+      display: flex;
+      align-items: baseline;
+      gap: 6px;
+      margin-bottom: 32px;
+    }
+
+    .track-stat-prefix {
+      font-family: var(--font-display);
+      font-size: 1rem;
+      color: var(--text-secondary);
+    }
+
+    .track-stat-number {
+      font-family: var(--font-display);
+      font-size: clamp(3rem, 8vw, 4.5rem);
+      font-weight: 800;
+      color: var(--gold);
+      line-height: 1;
+      letter-spacing: -0.02em;
+    }
+
+    .track-stat-unit {
+      font-family: var(--font-display);
+      font-size: 1.2rem;
+      color: var(--gold-dim);
+      letter-spacing: 0.08em;
+    }
+
+    .track-stat-caption {
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+      margin-bottom: 40px;
+      padding-bottom: 40px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .track-body p {
+      font-size: 0.95rem;
+      line-height: 2;
+      margin-bottom: 24px;
+      color: var(--text-primary);
+    }
+
+    .defense-list {
+      list-style: none;
+      margin: 32px 0;
+      padding: 0;
+    }
+
+    .defense-list li {
+      position: relative;
+      padding: 16px 20px 16px 52px;
+      background: var(--bg-card);
+      border-radius: 6px;
+      margin-bottom: 8px;
+      font-size: 0.92rem;
+      line-height: 1.7;
+      color: var(--text-primary);
+      border: 1px solid var(--border);
+      transition: border-color 0.3s ease;
+    }
+
+    .defense-list li:hover {
+      border-color: var(--gold-dim);
+    }
+
+    .defense-list li::before {
+      content: '';
+      position: absolute;
+      left: 22px;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 8px;
+      height: 8px;
+      border: 2px solid var(--gold-dim);
+      border-radius: 2px;
+      background: transparent;
+    }
+
+    .track-conclusion {
+      font-family: var(--font-display);
+      font-weight: 600;
+      color: var(--gold-light) !important;
+      font-size: 1rem !important;
+    }
+
+    /* --- Features Section --- */
+    .features {
+      padding: 100px 0;
+      background: var(--bg-secondary);
+      position: relative;
+    }
+
+    .features::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--border-light), transparent);
+    }
+
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin-bottom: 48px;
+    }
+
+    .feature-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 36px 28px;
+      transition: border-color 0.3s ease, transform 0.3s var(--ease-out);
+      position: relative;
+    }
+
+    .feature-card:hover {
+      border-color: var(--gold-dim);
+      transform: translateY(-3px);
+    }
+
+    .feature-card-number {
+      font-family: var(--font-display);
+      font-size: 2.5rem;
+      font-weight: 800;
+      color: var(--border-light);
+      line-height: 1;
+      margin-bottom: 20px;
+      letter-spacing: -0.03em;
+    }
+
+    .feature-card h3 {
+      font-family: var(--font-display);
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: 12px;
+      letter-spacing: 0.04em;
+      line-height: 1.5;
+    }
+
+    .feature-card p {
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+      line-height: 1.8;
+    }
+
+    .features-assessment {
+      background: var(--bg-card);
+      border: 1px solid var(--gold-dim);
+      border-radius: 8px;
+      padding: 32px 36px;
+      text-align: center;
+    }
+
+    .features-assessment p {
+      font-family: var(--font-display);
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: var(--gold-light);
+      letter-spacing: 0.04em;
+      line-height: 1.8;
+    }
+
+    /* --- Fee Section --- */
+    .fee {
+      padding: 100px 0;
+      background: var(--bg-primary);
+      position: relative;
+    }
+
+    .fee::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--border-light), transparent);
+    }
+
+    .fee-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-bottom: 24px;
+    }
+
+    .fee-table th,
+    .fee-table td {
+      padding: 20px 24px;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.95rem;
+    }
+
+    .fee-table thead th {
+      font-family: var(--font-display);
+      font-size: 0.78rem;
+      font-weight: 500;
+      color: var(--text-muted);
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      border-bottom: 2px solid var(--border-light);
+      padding-bottom: 14px;
+    }
+
+    .fee-table tbody th {
+      font-weight: 500;
+      color: var(--text-primary);
+      width: 40%;
+      vertical-align: top;
+    }
+
+    .fee-table tbody td {
+      color: var(--text-primary);
+    }
+
+    .fee-table tbody tr:last-child th,
+    .fee-table tbody tr:last-child td {
+      border-bottom: none;
+    }
+
+    .fee-free {
+      font-family: var(--font-display);
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: var(--gold);
+      letter-spacing: 0.06em;
+    }
+
+    .fee-note {
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+      line-height: 1.8;
+      padding-top: 8px;
+      border-top: 1px solid var(--border);
+    }
+
+    /* --- Why Now Section --- */
+    .why-now {
+      padding: 100px 0;
+      background: var(--bg-secondary);
+      position: relative;
+    }
+
+    .why-now::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--border-light), transparent);
+    }
+
+    .why-now-list {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 48px;
+      counter-reset: why-counter;
+    }
+
+    .why-now-list li {
+      counter-increment: why-counter;
+      display: flex;
+      gap: 24px;
+      padding: 28px 0;
+      border-bottom: 1px solid var(--border);
+      align-items: flex-start;
+    }
+
+    .why-now-list li:last-child {
+      border-bottom: none;
+    }
+
+    .why-now-list li::before {
+      content: counter(why-counter, decimal-leading-zero);
+      font-family: var(--font-display);
+      font-size: 1.6rem;
+      font-weight: 800;
+      color: var(--border-light);
+      flex-shrink: 0;
+      line-height: 1.4;
+      min-width: 40px;
+    }
+
+    .why-now-list li div {
+      flex: 1;
+    }
+
+    .why-now-list li h4 {
+      font-family: var(--font-display);
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      margin-bottom: 6px;
+      letter-spacing: 0.03em;
+    }
+
+    .why-now-list li p {
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+      line-height: 1.8;
+    }
+
+    .why-now-statement {
+      text-align: center;
+      font-family: var(--font-display);
+      font-size: clamp(1.1rem, 2.5vw, 1.35rem);
+      font-weight: 700;
+      color: var(--gold-light);
+      letter-spacing: 0.06em;
+      padding: 40px 0 0;
+      border-top: 1px solid var(--border);
+    }
+
+    /* --- Final CTA Section --- */
+    .final-cta {
+      padding: 100px 0;
+      background: var(--bg-primary);
+      position: relative;
+      text-align: center;
+      overflow: hidden;
+    }
+
+    .final-cta::before {
+      content: '';
+      position: absolute;
+      top: -100px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 800px;
+      height: 400px;
+      background: radial-gradient(ellipse, var(--line-green-glow) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .final-cta::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--border-light), transparent);
+    }
+
+    .final-cta .container {
+      position: relative;
+      z-index: 1;
+    }
+
+    .final-heading {
+      font-family: var(--font-display);
+      font-size: clamp(1.5rem, 4vw, 2.2rem);
+      font-weight: 800;
+      color: var(--text-primary);
+      margin-bottom: 24px;
+      letter-spacing: 0.04em;
+      line-height: 1.5;
+    }
+
+    .final-desc {
+      font-size: 0.93rem;
+      color: var(--text-secondary);
+      line-height: 1.9;
+      max-width: 560px;
+      margin: 0 auto 40px;
+    }
+
+    .final-note {
+      margin-top: 48px;
+      padding-top: 32px;
+      border-top: 1px solid var(--border);
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      line-height: 1.8;
+      max-width: 500px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    /* --- Footer --- */
+    .footer {
+      background: var(--bg-secondary);
+      border-top: 1px solid var(--border);
+      padding: 64px 0 40px;
+    }
+
+    .footer-label {
+      font-size: 0.72rem;
+      color: var(--text-muted);
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+    }
+
+    .footer-firm {
+      font-family: var(--font-display);
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--text-primary);
+      letter-spacing: 0.08em;
+      margin-bottom: 4px;
+    }
+
+    .footer-bar {
+      font-size: 0.82rem;
+      color: var(--text-secondary);
+      margin-bottom: 24px;
+    }
+
+    .footer-details {
+      font-size: 0.85rem;
+      color: var(--text-secondary);
+      line-height: 2;
+    }
+
+    .footer-details address {
+      font-style: normal;
+    }
+
+    .footer-bottom {
+      margin-top: 48px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      font-size: 0.72rem;
+      color: var(--text-muted);
+      letter-spacing: 0.04em;
+    }
+
+    /* --- Scroll Animations --- */
+    .reveal {
+      opacity: 0;
+      transform: translateY(32px);
+      transition: opacity 0.8s var(--ease-out), transform 0.8s var(--ease-out);
+    }
+
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .reveal-delay-1 { transition-delay: 0.08s; }
+    .reveal-delay-2 { transition-delay: 0.16s; }
+    .reveal-delay-3 { transition-delay: 0.24s; }
+
+    /* --- Responsive --- */
+    @media (max-width: 768px) {
+      .hero {
+        padding: 130px 0 80px;
+      }
+
+      .hero-target {
+        font-size: 1.45rem;
+      }
+
+      .hero-sub {
+        font-size: 1rem;
+        margin-bottom: 36px;
+      }
+
+      .line-cta {
+        font-size: 0.95rem;
+        padding: 16px 32px;
+        width: 100%;
+        justify-content: center;
+      }
+
+      .features-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+      }
+
+      .feature-card {
+        padding: 28px 24px;
+      }
+
+      .feature-card-number {
+        font-size: 2rem;
+        margin-bottom: 14px;
+      }
+
+      .fee-table th,
+      .fee-table td {
+        padding: 16px 12px;
+        font-size: 0.88rem;
+      }
+
+      .fee-table tbody th {
+        width: 38%;
+      }
+
+      .why-now-list li {
+        gap: 16px;
+        padding: 22px 0;
+      }
+
+      .situation-highlight {
+        padding: 22px 20px;
+      }
+
+      .track-stat-number {
+        font-size: 3rem;
+      }
+
+      .section-heading {
+        font-size: 1.35rem;
+      }
+
+      .features-assessment {
+        padding: 24px 20px;
+      }
+
+      .features-assessment p {
+        font-size: 0.95rem;
+      }
+
+      .final-heading {
+        font-size: 1.4rem;
+      }
+
+      .header-badge {
+        display: none;
+      }
+    }
+
+    @media (max-width: 480px) {
+      html {
+        font-size: 15px;
+      }
+
+      .hero {
+        padding: 120px 0 64px;
+      }
+
+      .hero-target {
+        font-size: 1.3rem;
+      }
+
+      .defense-list li {
+        padding-left: 40px;
+        font-size: 0.88rem;
+      }
+
+      .defense-list li::before {
+        left: 16px;
+      }
+
+      .footer {
+        padding: 48px 0 32px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="header-inner">
+      <span class="header-firm">弁護士法人 ATB</span>
+      <span class="header-badge">第一東京弁護士会所属</span>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-eyecatch">
+        <span class="hero-eyecatch-dot"></span>
+        <span class="hero-eyecatch-text">情報待機登録 受付中</span>
+      </div>
+      <h1 class="hero-target">
+        令和7年9月3日時点で<em>ニデック株</em>を保有し、<br>
+        その後に売却損が生じた投資家の方へ
+      </h1>
+      <p class="hero-sub">
+        まずは、情報を受け取れる体制を整えてください。
+      </p>
+      <div class="hero-cta-area">
+        <a href="#" class="line-cta">
+          <svg viewBox="0 0 120 120" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+            <path d="M101.15 55.05c0-22.1-22.16-40.1-49.4-40.1S2.35 32.95 2.35 55.05c0 19.82 17.58 36.42 41.33 39.57 1.61.35 3.8 1.06 4.36 2.44.5 1.25.33 3.21.16 4.47 0 0-.58 3.49-.71 4.23-.22 1.25-.99 4.89 4.28 2.67s28.47-16.76 38.84-28.71h-.01c7.15-7.84 10.55-15.8 10.55-24.67z"/>
+            <path fill="#06C755" d="M42.54 44.98h-3.81a1.05 1.05 0 00-1.05 1.05v23.57c0 .58.47 1.05 1.05 1.05h3.81c.58 0 1.05-.47 1.05-1.05V46.03c0-.58-.47-1.05-1.05-1.05zM65.4 44.98h-3.81a1.05 1.05 0 00-1.05 1.05v14.01L49.97 45.45a1.12 1.12 0 00-.08-.1l-.01-.01a.87.87 0 00-.06-.07l-.02-.02-.06-.05-.03-.02-.05-.04-.03-.02-.06-.03-.03-.01-.06-.03-.03-.01-.06-.02h-.04l-.06-.02h-3.96a1.05 1.05 0 00-1.05 1.05v23.57c0 .58.47 1.05 1.05 1.05h3.81c.58 0 1.05-.47 1.05-1.05V55.59l10.58 14.62c.08.11.17.2.27.28l.02.01.05.03.03.02.05.03.04.02.04.02.05.02.02.01a1.1 1.1 0 00.28.04h3.81c.58 0 1.05-.47 1.05-1.05V46.03c0-.58-.47-1.05-1.05-1.05zM35.36 64.74h-9.87V46.03c0-.58-.47-1.05-1.05-1.05H20.6c-.58 0-1.05.47-1.05 1.05v23.56c0 .29.12.55.31.73l.01.01c.19.19.45.31.73.31h14.76c.58 0 1.05-.47 1.05-1.05v-3.81c0-.57-.47-1.04-1.05-1.04zM83.93 50.88c.58 0 1.05-.47 1.05-1.05v-3.81c0-.58-.47-1.05-1.05-1.05H69.17a1.05 1.05 0 00-.74.31l-.01.01c-.19.19-.31.45-.31.73v23.56c0 .29.12.55.31.74l.01.01c.19.19.45.31.73.31h14.77c.58 0 1.05-.47 1.05-1.05v-3.81c0-.58-.47-1.05-1.05-1.05h-9.87v-4.04h9.87c.58 0 1.05-.47 1.05-1.05v-3.81c0-.58-.47-1.05-1.05-1.05h-9.87v-4.04h9.87z"/>
+          </svg>
+          LINE で情報待機登録をする
+        </a>
+        <span class="line-cta-note">訴訟の申込ではありません。費用・リスクは一切発生しません。</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Situation -->
+  <section class="situation">
+    <div class="container">
+      <div class="section-label reveal">
+        <span>状況のご説明</span>
+      </div>
+      <h2 class="section-heading reveal">
+        なぜ今、「情報待機登録」が必要なのか
+      </h2>
+      <div class="situation-body">
+        <p class="reveal">
+          ニデック株式会社の決算に不正の疑いが浮上し、株価が大きく下落しました。
+          これにより、多くの投資家の方に損失が生じている可能性があります。
+        </p>
+        <p class="reveal">
+          しかしながら、現段階では<strong style="color:var(--gold-light)">第三者委員会の調査報告が公表されるまで</strong>、本格的な損害賠償請求を開始することはできません。
+        </p>
+        <p class="reveal">
+          そこで当事務所では、報告公開後に迅速な損害賠償請求へ移行できるよう、対象となる投資家の方に<strong style="color:var(--gold-light)">優先的に情報を配信</strong>する体制を整えています。
+        </p>
+        <div class="situation-highlight reveal">
+          <p>LINE登録は訴訟への参加申込ではありません。</p>
+          <p>権利を確保するための「情報待機登録」です。費用やリスクは一切発生しません。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Track Record -->
+  <section class="track-record">
+    <div class="container">
+      <div class="section-label reveal">
+        <span>過去の実績</span>
+      </div>
+      <h2 class="section-heading reveal">
+        粉飾決算事件で請求額の約4割を回収
+      </h2>
+      <div class="track-stat reveal">
+        <span class="track-stat-prefix">和解回収率</span>
+        <span class="track-stat-number">約40</span>
+        <span class="track-stat-unit">%</span>
+      </div>
+      <p class="track-stat-caption reveal">
+        大手上場企業の粉飾決算事件において、投資家側で集団訴訟を担当した際の実績
+      </p>
+      <div class="track-body">
+        <p class="reveal">
+          この経験から、企業側が主張してくる典型的な反論を熟知しています。
+        </p>
+        <ul class="defense-list">
+          <li class="reveal reveal-delay-1">株価下落には、不正以外の市場要因も影響している</li>
+          <li class="reveal reveal-delay-2">粉飾がなければ購入しなかったという因果関係の証明が不十分である</li>
+          <li class="reveal reveal-delay-3">水増しされた利益部分のみが損害にあたり、請求額は限定される</li>
+        </ul>
+        <p class="track-conclusion reveal">
+          こうした攻防を見据えたうえで、現実的に回収を実現する訴訟戦略を構築します。
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features -->
+  <section class="features">
+    <div class="container">
+      <div class="section-label reveal">
+        <span>当事務所の特徴</span>
+      </div>
+      <h2 class="section-heading reveal">
+        迅速な権利回復のための3つの強み
+      </h2>
+      <div class="features-grid">
+        <div class="feature-card reveal reveal-delay-1">
+          <div class="feature-card-number">01</div>
+          <h3>金融商品取引法に<br>精通した弁護士が対応</h3>
+          <p>証券訴訟に必要な専門知識と実務経験を備えた弁護士が、全件を直接担当いたします。</p>
+        </div>
+        <div class="feature-card reveal reveal-delay-2">
+          <div class="feature-card-number">02</div>
+          <h3>企業側の典型反論を<br>織り込んだ訴訟設計</h3>
+          <p>過去の訴訟経験から予想される反論をあらかじめ想定し、攻略戦略を事前に準備します。</p>
+        </div>
+        <div class="feature-card reveal reveal-delay-3">
+          <div class="feature-card-number">03</div>
+          <h3>第三者委員会の報告後<br>最速で請求を開始</h3>
+          <p>報告公開直後に損害賠償請求へ移行できるよう、必要な準備を今から進めています。</p>
+        </div>
+      </div>
+      <div class="features-assessment reveal">
+        <p>今回の状況は、投資家にとって<br>損害賠償請求の蓋然性が高い事案と考えています。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Fee -->
+  <section class="fee">
+    <div class="container">
+      <div class="section-label reveal">
+        <span>費用について</span>
+      </div>
+      <h2 class="section-heading reveal">
+        相談料・着手金は無料です
+      </h2>
+      <table class="fee-table reveal">
+        <thead>
+          <tr>
+            <th>項目</th>
+            <th>内容</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th>相談料・着手金</th>
+            <td><span class="fee-free">無料</span></td>
+          </tr>
+          <tr>
+            <th>実費（印紙・郵券等）</th>
+            <td>保有株数 &times; 10円を想定</td>
+          </tr>
+          <tr>
+            <th>成功報酬</th>
+            <td>回収金額の 25%（税別）</td>
+          </tr>
+        </tbody>
+      </table>
+      <p class="fee-note reveal">
+        ※ 訴訟に進むかどうかは、第三者委員会の報告書が公開された後にご判断いただけます。<br>
+        　 LINE登録の時点では費用は一切発生しません。
+      </p>
+    </div>
+  </section>
+
+  <!-- Why Now -->
+  <section class="why-now">
+    <div class="container">
+      <div class="section-label reveal">
+        <span>なぜ今、登録すべきか</span>
+      </div>
+      <h2 class="section-heading reveal">
+        今必要なのは「参加表明」ではなく<br>「情報の確保」です
+      </h2>
+      <ul class="why-now-list">
+        <li class="reveal reveal-delay-1">
+          <div>
+            <h4>報告書の公開後に動き始めては遅い</h4>
+            <p>第三者委員会の報告書が公開されてから情報を集め始めると、権利行使のタイミングに遅れが生じる可能性があります。</p>
+          </div>
+        </li>
+        <li class="reveal reveal-delay-2">
+          <div>
+            <h4>登録に費用やリスクは一切ありません</h4>
+            <p>LINE登録は無料です。訴訟への参加を強制するものではなく、いつでも登録解除が可能です。</p>
+          </div>
+        </li>
+        <li class="reveal reveal-delay-3">
+          <div>
+            <h4>備えがあれば、必要な瞬間にすぐ動ける</h4>
+            <p>事前に情報を受け取れる体制を整えておくことで、報告公開後の最も重要な局面で迅速に行動に移すことができます。</p>
+          </div>
+        </li>
+      </ul>
+      <p class="why-now-statement reveal">
+        今は「待つ」のではなく、「備える」段階です。
+      </p>
+    </div>
+  </section>
+
+  <!-- Final CTA -->
+  <section class="final-cta">
+    <div class="container">
+      <h2 class="final-heading reveal">
+        まずはLINE登録で<br>情報を受け取る準備を
+      </h2>
+      <p class="final-desc reveal">
+        訴訟への申込ではありません。<br>
+        優先的に情報を受け取る権利を確保するための登録です。
+      </p>
+      <div class="reveal">
+        <a href="#" class="line-cta">
+          <svg viewBox="0 0 120 120" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+            <path d="M101.15 55.05c0-22.1-22.16-40.1-49.4-40.1S2.35 32.95 2.35 55.05c0 19.82 17.58 36.42 41.33 39.57 1.61.35 3.8 1.06 4.36 2.44.5 1.25.33 3.21.16 4.47 0 0-.58 3.49-.71 4.23-.22 1.25-.99 4.89 4.28 2.67s28.47-16.76 38.84-28.71h-.01c7.15-7.84 10.55-15.8 10.55-24.67z"/>
+            <path fill="#06C755" d="M42.54 44.98h-3.81a1.05 1.05 0 00-1.05 1.05v23.57c0 .58.47 1.05 1.05 1.05h3.81c.58 0 1.05-.47 1.05-1.05V46.03c0-.58-.47-1.05-1.05-1.05zM65.4 44.98h-3.81a1.05 1.05 0 00-1.05 1.05v14.01L49.97 45.45a1.12 1.12 0 00-.08-.1l-.01-.01a.87.87 0 00-.06-.07l-.02-.02-.06-.05-.03-.02-.05-.04-.03-.02-.06-.03-.03-.01-.06-.03-.03-.01-.06-.02h-.04l-.06-.02h-3.96a1.05 1.05 0 00-1.05 1.05v23.57c0 .58.47 1.05 1.05 1.05h3.81c.58 0 1.05-.47 1.05-1.05V55.59l10.58 14.62c.08.11.17.2.27.28l.02.01.05.03.03.02.05.03.04.02.04.02.05.02.02.01a1.1 1.1 0 00.28.04h3.81c.58 0 1.05-.47 1.05-1.05V46.03c0-.58-.47-1.05-1.05-1.05zM35.36 64.74h-9.87V46.03c0-.58-.47-1.05-1.05-1.05H20.6c-.58 0-1.05.47-1.05 1.05v23.56c0 .29.12.55.31.73l.01.01c.19.19.45.31.73.31h14.76c.58 0 1.05-.47 1.05-1.05v-3.81c0-.57-.47-1.04-1.05-1.04zM83.93 50.88c.58 0 1.05-.47 1.05-1.05v-3.81c0-.58-.47-1.05-1.05-1.05H69.17a1.05 1.05 0 00-.74.31l-.01.01c-.19.19-.31.45-.31.73v23.56c0 .29.12.55.31.74l.01.01c.19.19.45.31.73.31h14.77c.58 0 1.05-.47 1.05-1.05v-3.81c0-.58-.47-1.05-1.05-1.05h-9.87v-4.04h9.87c.58 0 1.05-.47 1.05-1.05v-3.81c0-.58-.47-1.05-1.05-1.05h-9.87v-4.04h9.87z"/>
+          </svg>
+          LINE で情報待機登録をする
+        </a>
+      </div>
+      <p class="final-note reveal">
+        報告書公開後、訴訟準備開始のご案内と<br>お手続き方法をLINEでお知らせいたします。
+      </p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p class="footer-label">運営・お問い合わせ先</p>
+      <p class="footer-firm">弁護士法人 ATB</p>
+      <p class="footer-bar">第一東京弁護士会所属</p>
+      <div class="footer-details">
+        <address>
+          〒105-0013<br>
+          東京都港区浜松町 2-7-16<br>
+          第3小森谷ビル 本館 10F
+        </address>
+        <p style="margin-top: 16px;">担当弁護士　藤吉修崇</p>
+      </div>
+      <p class="footer-bottom">&copy; 弁護士法人 ATB All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    // Scroll reveal
+    const revealElements = document.querySelectorAll('.reveal');
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+        }
+      });
+    }, {
+      threshold: 0.12,
+      rootMargin: '0px 0px -40px 0px'
+    });
+
+    revealElements.forEach(el => revealObserver.observe(el));
+  </script>
+
+</body>
+</html>
