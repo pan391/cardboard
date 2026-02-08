@@ -1,0 +1,702 @@
+/* ========================================
+   一般社団法人ダンボール集客 - Landing Page
+   ======================================== */
+
+/* --- リセット & ベース --- */
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --color-bg: #faf6f0;
+  --color-bg-warm: #f0e8d8;
+  --color-bg-dark: #3a3028;
+  --color-text: #2c2418;
+  --color-text-light: #6b5e50;
+  --color-text-white: #faf6f0;
+  --color-accent: #8b6914;
+  --color-accent-light: #c4a44a;
+  --color-border: #d4c8b0;
+  --color-card-bg: #ffffff;
+  --font-sans: 'Noto Sans JP', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-serif: 'Noto Serif JP', 'Yu Mincho', serif;
+  --container-max: 1100px;
+  --section-padding: 100px 0;
+  --transition: 0.3s ease;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: var(--color-text);
+  background-color: var(--color-bg);
+  line-height: 1.9;
+  -webkit-font-smoothing: antialiased;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  color: var(--color-accent);
+  text-decoration: none;
+  transition: color var(--transition);
+}
+
+a:hover {
+  color: var(--color-accent-light);
+}
+
+.container {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* --- ナビゲーション --- */
+.nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  background: transparent;
+  transition: background var(--transition), box-shadow var(--transition);
+}
+
+.nav--scrolled {
+  background: rgba(58, 48, 40, 0.95);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 2px 20px rgba(0, 0, 0, 0.15);
+}
+
+.nav-inner {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 64px;
+}
+
+.nav-logo {
+  font-family: var(--font-serif);
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--color-text-white);
+  letter-spacing: 0.1em;
+}
+
+.nav-logo:hover {
+  color: var(--color-accent-light);
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  list-style: none;
+}
+
+.nav-links a {
+  color: var(--color-text-white);
+  font-size: 0.85rem;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  transition: color var(--transition);
+}
+
+.nav-links a:hover {
+  color: var(--color-accent-light);
+}
+
+.nav-cta {
+  background: var(--color-accent);
+  padding: 8px 20px;
+  border-radius: 4px;
+  color: var(--color-text-white) !important;
+}
+
+.nav-cta:hover {
+  background: var(--color-accent-light);
+  color: var(--color-text) !important;
+}
+
+.nav-toggle {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+}
+
+.nav-toggle span {
+  display: block;
+  width: 24px;
+  height: 2px;
+  background: var(--color-text-white);
+  border-radius: 2px;
+  transition: transform var(--transition), opacity var(--transition);
+}
+
+.nav-toggle--open span:nth-child(1) {
+  transform: rotate(45deg) translate(5px, 5px);
+}
+
+.nav-toggle--open span:nth-child(2) {
+  opacity: 0;
+}
+
+.nav-toggle--open span:nth-child(3) {
+  transform: rotate(-45deg) translate(5px, -5px);
+}
+
+/* --- ヒーローセクション --- */
+.hero {
+  position: relative;
+  height: 100vh;
+  min-height: 600px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.hero-bg {
+  position: absolute;
+  inset: 0;
+}
+
+.hero-bg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(42, 34, 24, 0.4) 0%,
+    rgba(42, 34, 24, 0.6) 50%,
+    rgba(42, 34, 24, 0.8) 100%
+  );
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  color: var(--color-text-white);
+  padding: 0 24px;
+}
+
+.hero-sub {
+  font-family: var(--font-serif);
+  font-size: 1.1rem;
+  letter-spacing: 0.3em;
+  margin-bottom: 12px;
+  opacity: 0.9;
+}
+
+.hero-title {
+  font-family: var(--font-serif);
+  font-size: clamp(2.5rem, 7vw, 4.5rem);
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  margin-bottom: 24px;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+.hero-tagline {
+  font-size: 1.05rem;
+  letter-spacing: 0.1em;
+  opacity: 0.85;
+  font-weight: 300;
+}
+
+/* --- セクション共通 --- */
+.section {
+  padding: var(--section-padding);
+}
+
+.section-title {
+  font-family: var(--font-serif);
+  font-size: clamp(1.6rem, 4vw, 2.2rem);
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 56px;
+  letter-spacing: 0.1em;
+  position: relative;
+  color: var(--color-text);
+}
+
+.section-title::after {
+  content: '';
+  display: block;
+  width: 60px;
+  height: 3px;
+  background: var(--color-accent);
+  margin: 16px auto 0;
+  border-radius: 2px;
+}
+
+.section-title span {
+  display: block;
+  font-size: 0.55em;
+  font-weight: 400;
+  color: var(--color-text-light);
+  margin-top: 8px;
+  letter-spacing: 0.05em;
+}
+
+.section-title--light {
+  color: var(--color-text-white);
+}
+
+.section-title--light::after {
+  background: var(--color-accent-light);
+}
+
+/* --- 社名の由来 --- */
+.section--origin {
+  background: var(--color-bg);
+}
+
+.origin-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.origin-text p {
+  margin-bottom: 24px;
+  font-size: 0.95rem;
+  line-height: 2;
+}
+
+.origin-text strong {
+  color: var(--color-accent);
+}
+
+.origin-image {
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.1);
+}
+
+.origin-image img {
+  width: 100%;
+  height: auto;
+  transition: transform 0.6s ease;
+}
+
+.origin-image:hover img {
+  transform: scale(1.03);
+}
+
+/* --- 事業紹介 --- */
+.section--business {
+  background: var(--color-bg-warm);
+}
+
+.business-intro {
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto 60px;
+  font-size: 0.95rem;
+}
+
+.business-intro p {
+  margin-bottom: 12px;
+}
+
+.business-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+}
+
+.business-card {
+  background: var(--color-card-bg);
+  padding: 40px 32px;
+  border-radius: 8px;
+  text-align: center;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.business-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.1);
+}
+
+.business-card-icon {
+  width: 56px;
+  height: 56px;
+  margin: 0 auto 20px;
+  color: var(--color-accent);
+}
+
+.business-card-icon svg {
+  width: 100%;
+  height: 100%;
+}
+
+.business-card h3 {
+  font-family: var(--font-serif);
+  font-size: 1.2rem;
+  margin-bottom: 16px;
+  letter-spacing: 0.1em;
+}
+
+.business-card p {
+  font-size: 0.88rem;
+  color: var(--color-text-light);
+  line-height: 1.8;
+}
+
+/* --- 著作権クリア宣言 --- */
+.section--copyright {
+  background: var(--color-bg);
+}
+
+.copyright-box {
+  max-width: 800px;
+  margin: 0 auto;
+  background: var(--color-card-bg);
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  padding: 48px 40px;
+  position: relative;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+}
+
+.copyright-icon {
+  width: 48px;
+  height: 48px;
+  color: var(--color-accent);
+  margin: 0 auto 24px;
+}
+
+.copyright-icon svg {
+  width: 100%;
+  height: 100%;
+}
+
+.copyright-box p {
+  font-size: 0.93rem;
+  margin-bottom: 16px;
+  line-height: 1.9;
+  text-align: justify;
+}
+
+.copyright-box p:last-child {
+  margin-bottom: 0;
+}
+
+/* --- 制作・取引実績 --- */
+.section--works {
+  background: var(--color-bg-warm);
+}
+
+.works-note {
+  text-align: center;
+  font-size: 0.85rem;
+  color: var(--color-text-light);
+  margin-top: -40px;
+  margin-bottom: 48px;
+}
+
+.works-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+}
+
+.works-year {
+  font-family: var(--font-serif);
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: var(--color-accent);
+  letter-spacing: 0.1em;
+  margin-bottom: 24px;
+  padding-bottom: 12px;
+  border-bottom: 2px solid var(--color-border);
+}
+
+.works-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.works-item {
+  background: var(--color-card-bg);
+  padding: 24px;
+  border-radius: 6px;
+  border-left: 4px solid var(--color-accent);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+  transition: transform var(--transition);
+}
+
+.works-item:hover {
+  transform: translateX(4px);
+}
+
+.works-item h4 {
+  font-size: 0.95rem;
+  font-weight: 700;
+  margin-bottom: 6px;
+  color: var(--color-text);
+}
+
+.works-item p {
+  font-size: 0.82rem;
+  color: var(--color-text-light);
+  line-height: 1.7;
+}
+
+.works-more {
+  text-align: center;
+  margin-top: 40px;
+  font-family: var(--font-serif);
+  font-size: 1.1rem;
+  color: var(--color-text-light);
+  letter-spacing: 0.2em;
+}
+
+/* --- ごあいさつ --- */
+.section--greeting {
+  background: var(--color-bg);
+}
+
+.greeting-content {
+  display: grid;
+  grid-template-columns: 1.3fr 0.7fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.greeting-text p {
+  font-size: 0.93rem;
+  margin-bottom: 20px;
+  line-height: 2;
+}
+
+.greeting-sign {
+  margin-top: 36px;
+  font-family: var(--font-serif);
+  font-size: 1rem;
+  line-height: 2;
+}
+
+.greeting-sign strong {
+  font-size: 1.15rem;
+  letter-spacing: 0.1em;
+}
+
+.greeting-image {
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+}
+
+/* --- お問い合わせ --- */
+.section--contact {
+  background: var(--color-bg-dark);
+  color: var(--color-text-white);
+  padding: 80px 0;
+}
+
+.contact-content {
+  max-width: 600px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.contact-company {
+  font-family: var(--font-serif);
+  font-size: 1.2rem;
+  margin-bottom: 32px;
+  letter-spacing: 0.1em;
+}
+
+.contact-details {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.95rem;
+}
+
+.contact-item svg {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+  color: var(--color-accent-light);
+}
+
+.contact-item a {
+  color: var(--color-text-white);
+}
+
+.contact-item a:hover {
+  color: var(--color-accent-light);
+}
+
+.contact-item span {
+  text-align: left;
+  line-height: 1.7;
+}
+
+/* --- フッター --- */
+.footer {
+  background: #2a2218;
+  text-align: center;
+  padding: 24px 0;
+}
+
+.footer p {
+  color: rgba(250, 246, 240, 0.5);
+  font-size: 0.78rem;
+  letter-spacing: 0.05em;
+}
+
+/* --- アニメーション --- */
+.fade-in {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.fade-in--visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* --- レスポンシブ --- */
+@media (max-width: 768px) {
+  :root {
+    --section-padding: 72px 0;
+  }
+
+  .nav-toggle {
+    display: flex;
+  }
+
+  .nav-links {
+    position: fixed;
+    top: 64px;
+    left: 0;
+    right: 0;
+    background: rgba(58, 48, 40, 0.97);
+    backdrop-filter: blur(10px);
+    flex-direction: column;
+    padding: 24px 0;
+    gap: 0;
+    transform: translateY(-120%);
+    transition: transform 0.4s ease;
+  }
+
+  .nav-links--open {
+    transform: translateY(0);
+  }
+
+  .nav-links li {
+    width: 100%;
+    text-align: center;
+  }
+
+  .nav-links a {
+    display: block;
+    padding: 14px 24px;
+    font-size: 0.95rem;
+  }
+
+  .nav-cta {
+    margin: 12px 24px 0;
+    text-align: center;
+    display: block !important;
+  }
+
+  .origin-content {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .origin-image {
+    order: -1;
+  }
+
+  .business-cards {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .works-list {
+    grid-template-columns: 1fr;
+  }
+
+  .greeting-content {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .greeting-image {
+    max-width: 360px;
+    margin: 0 auto;
+  }
+
+  .copyright-box {
+    padding: 32px 24px;
+  }
+
+  .section-title {
+    margin-bottom: 40px;
+  }
+}
+
+@media (max-width: 480px) {
+  html {
+    font-size: 15px;
+  }
+
+  .hero {
+    min-height: 500px;
+  }
+
+  .hero-title {
+    letter-spacing: 0.08em;
+  }
+
+  .business-card {
+    padding: 32px 24px;
+  }
+
+  .works-item {
+    padding: 18px;
+  }
+}
